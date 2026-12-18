@@ -1,0 +1,5 @@
+﻿Yöntem,En İyi,Ortalama,Standart Sapma,Optimumdan Sapma (%),Süre (s)
+En Yakın Komşu,25943,27077.7,866.72,27.23,0.001
+En Yakın Komşu + 2-opt,21393,21897.7,442.62,2.89,0.054
+Genetik Algoritma,31116,32974.9,1915.57,54.94,1.384
+Tabu Arama (Tenure=30),21480,21843.1,285.51,2.64,1.285

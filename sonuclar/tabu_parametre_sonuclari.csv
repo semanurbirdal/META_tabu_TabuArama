@@ -1,0 +1,5 @@
+﻿Yöntem,En İyi,Ortalama,Standart Sapma,Optimumdan Sapma (%),Süre (s),Ort. Asp.
+Tabu=5 (Asp. Açık),21812,22176.1,275.75,4.2,1.294,3.2
+Tabu=15 (Asp. Açık),21636,21976.0,352.97,3.26,1.279,8.1
+Tabu=30 (Asp. Açık),21480,21843.1,285.51,2.64,1.285,13.4
+Tabu=15 (Asp. Kapalı),21647,22125.9,520.89,3.97,1.297,0.0
